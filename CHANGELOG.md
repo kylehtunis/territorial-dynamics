@@ -2,7 +2,7 @@
 
 This project follows [semantic versioning](https://semver.org). The API may change before 1.0.
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-20)
 
 First release.
 
