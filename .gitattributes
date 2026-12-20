@@ -1,0 +1,13 @@
+# Release archives (what the Asset Library downloads) hold only the library,
+# LICENSE and README.md. Everything else is for development.
+/* export-ignore
+/addons -export-ignore
+/addons/* export-ignore
+/addons/territorial_dynamics -export-ignore
+/LICENSE -export-ignore
+/README.md -export-ignore
+
+*.gd text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
